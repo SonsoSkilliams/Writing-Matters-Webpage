@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+}
+p, .title {
+    text-align: center;
+}
+p {
+    color: black;
+    font-size: 180%;
+    margin: 5%;
+    font-family: "Times New Roman", Times, serif;
+}
+h3 {
+    margin-top: 1%;
+    font-style: bold;
+}
+.title {
+    padding-top: 5%;
+    
+}
+header {
+    background-color: black;
+    color: white;
+    /* text-align: center; */
+    
+    padding: 1%;
+    z-index: 100;
+    top: 0;
+    position: sticky;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header {
+    margin-left: 1.5%;
+    
+    float: right;
+    color: white;
+    text-decoration: none;
+    font-size: 200%;
+    font-family: "Times New Roman", Times, serif;
+}
+.menu-toggle {
+    float: right;
+    padding: 0.5% 1% 0.5% 1%;
+    font-size: 150%;
+}
+
+img {
+    height: auto;
+    
+}
+.title-img {
+    margin: 2%;
+    max-width: 50%;
+}
+.float-left {
+    float: left;
+    width: 20%;
+    /* margin: 0 1.5rem 1rem 0;  */
+}
+.float-right {
+  float: right;
+  width: 20%;
+  /* margin: 0 0 1rem 1.5rem; */
+}
+.feature {
+    display: flex;
+    align-items: center; 
+    
+    /* gap: 2rem; */
+}
+.feature-text {
+    flex: 1; 
+    margin: 0;             
+}
+.feature img {
+  /* width: 400px;  */
+  max-width: 100%;
+  height: auto;
+  margin: 5%;
+}
+
+.small-text {
+    float: right; 
+    color: gray;
+    font-size: 100%;
+    flex-direction: column;
+}
+.photo-links a{
+    color: black;
+    padding: 5%;
+}
+.photo-links a:hover{
+    color: rgb(102, 133, 133);
+    padding: 5%;
+}
+
+
+
+
+html {
+  scroll-snap-type: y mandatory;
+}
+
+.screen {
+  /*height: 100vh;*/
+  height: 100dvh;
+  scroll-snap-align: start;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.audio_link {
+    margin-left: 1.5%;
+    
+    float: right;
+    color: white;
+    text-decoration: none;
+    font-size: 150%;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.audio_link:hover {
+    color: gray;
+}
+
+.vid {
+  display: block;       
+  margin: 2rem auto;     
+  width: 100%;           
+  max-width: 800px;      
+  height: auto;          
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);  
+}
+
+.thanks {
+    text-align: center;
+}
+/* fix so immages change when its mobile ect */
